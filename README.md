@@ -87,6 +87,7 @@ photon mapping, shader programming. Recommended projects are the PBRT, the ray t
 * [Learn Vulkan](https://vulkan-tutorial.com/), teaches the modern API, created by the same team that created OpenGL.
 * [Shader Toy](https://www.shadertoy.com/), site to create, visualize, and share GLSL shaders.
 * [Real-Time Rendering recommended books](http://www.realtimerendering.com/books.html), list of recommended books on the Real-Time Rendering's site.
+* [NEOVRIT 3D digital twin audit & mobile Three.js DPR guide](https://www.gurdharam.com/blog/neovrit-webgl-digital-twin), practical WebGL engineering audit covering 58.85 MB GLB asset packing and mobile DPR clamping.
 * [Jendrik Illner's blog](https://www.jendrikillner.com/tags/weekly/), Illner works for Ubisoft as a 3D programmer, every week he posts a summary of articles about 3D graphics, like shader tutorials, real-time rendering papers, etc.
 * [Ray Tracey's blog](http://raytracey.blogspot.com/), Sam Lapere's blog, leads the scientific team at EPFL Blue Brain Project. Lots of post about real time rendering.
 * [Inigo Quilez's site](http://www.iquilezles.org/index.html), articles and shader demos from the co-creator of [Shadertoy](https://www.shadertoy.com/).
